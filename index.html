@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AssistCam Saúde</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Sistema de apoio ao atendimento</p>
+          <h1>AssistCam Saúde</h1>
+        </div>
+        <div class="turn-time-panel">
+          <span class="label">Turno</span>
+          <strong id="turnClock">--:--:--</strong>
+        </div>
+      </header>
+
+      <main class="dashboard">
+        <section class="panel focus-panel">
+          <div class="panel-header">
+            <span class="panel-tag">Atendimento</span>
+            <h2>Senha Atual</h2>
+          </div>
+          <div id="currentToken" class="current-token">A-010</div>
+          <div class="mini-stats">
+            <div>
+              <span class="label">Atendimentos</span>
+              <strong id="attendanceCount">0</strong>
+            </div>
+            <div>
+              <span class="label">Última chamada</span>
+              <strong id="lastCalled">A-009</strong>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel queue-panel">
+          <div class="panel-header">
+            <span class="panel-tag">Fluxo</span>
+            <h2>Senhas Já Chamadas</h2>
+          </div>
+          <ul id="queueList" class="token-list" aria-live="polite"></ul>
+        </section>
+
+        <section class="panel stats-panel">
+          <div class="panel-header">
+            <span class="panel-tag">Resumo</span>
+            <h2>Atendimentos Realizados</h2>
+          </div>
+          <div id="totalAttendances" class="big-number">18</div>
+          <div class="quick-actions">
+            <button id="nextTokenBtn" class="action-button primary" type="button">Próxima Senha</button>
+            <button id="attendanceBtn" class="action-button" type="button">Registrar Atendimento</button>
+          </div>
+        </section>
+
+        <section class="panel notifications-panel">
+          <div class="panel-header">
+            <span class="panel-tag">Equipe</span>
+            <h2>Notificações</h2>
+          </div>
+          <ul id="notificationList" class="info-list"></ul>
+          <button id="notifyBtn" class="action-button secondary" type="button">Nova Mensagem</button>
+        </section>
+
+        <section class="panel calls-panel">
+          <div class="panel-header">
+            <span class="panel-tag">Contato</span>
+            <h2>Ligações</h2>
+          </div>
+          <div id="callCard" class="call-card">
+            <strong id="callName">Maria Souza</strong>
+            <span id="callSector">Recepção</span>
+            <small id="callTime">08:42</small>
+          </div>
+          <button id="callBtn" class="action-button" type="button">Próxima Ligação</button>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,116 @@
+# Sistema de Apoio ao Atendimento para Técnica de Enfermagem
+
+## Nome do Sistema
+
+**AssistCam Saúde**
+
+## Contexto
+
+Camila tem 29 anos e trabalha como técnica de enfermagem em um posto de saúde. Durante sua rotina, ela utiliza principalmente a memória para controlar as senhas já chamadas e os atendimentos realizados. Entretanto, interrupções frequentes causadas por colegas de trabalho e ligações telefônicas podem dificultar essa tarefa. Além disso, ela utiliza luvas durante boa parte do turno, exigindo uma interface simples e com botões de fácil interação.
+
+## Objetivo
+
+Desenvolver um sistema de apoio que permita acompanhar informações importantes do turno de trabalho sem exigir esforço de memorização, reduzindo distrações e facilitando a organização dos atendimentos.
+
+## Público-Alvo
+
+- Técnica de enfermagem Camila.
+- Uso individual.
+- Ambiente de posto de saúde.
+
+## Funcionalidades
+
+### Painel de Senhas Chamadas
+
+O sistema deverá exibir todas as senhas já chamadas durante o turno em uma lista organizada e de fácil visualização.
+
+### Contador de Atendimentos
+
+Cada paciente atendido será contabilizado automaticamente. O total ficará visível durante todo o expediente, permitindo que Camila saiba quantos atendimentos realizou sem necessidade de contagem manual.
+
+### Painel de Notificações
+
+Mensagens e avisos enviados por colegas serão exibidos em um painel específico da interface, evitando interrupções presenciais desnecessárias.
+
+### Identificação de Ligações
+
+Sempre que houver uma ligação recebida, o sistema mostrará previamente o nome ou identificação do contato antes que a chamada seja atendida.
+
+### Botões Adaptados para Uso com Luvas
+
+Os botões deverão possuir:
+
+- Área de toque ampliada.
+- Boa distância entre elementos.
+- Resposta imediata ao toque.
+- Feedback visual simples ao serem pressionados.
+
+## Estrutura da Interface
+
+### Cabeçalho
+
+- Nome do sistema.
+- Data e horário do turno.
+
+### Área Principal
+
+#### Senha Atual
+
+Exibição em destaque da senha que está sendo atendida.
+
+#### Senhas Já Chamadas
+
+Lista contendo todas as senhas registradas durante o turno.
+
+#### Atendimentos Realizados
+
+Contador numérico atualizado automaticamente.
+
+#### Notificações
+
+Área destinada ao recebimento de avisos e mensagens da equipe.
+
+#### Ligações
+
+Painel exibindo:
+
+- Nome do contato.
+- Setor.
+- Horário da ligação.
+
+## Requisitos de Usabilidade
+
+- Interface limpa e organizada.
+- Poucas informações por tela.
+- Sem animações excessivas.
+- Fácil leitura.
+- Baixa carga cognitiva.
+- Operação rápida durante os atendimentos.
+
+## Requisitos Técnicos
+
+### Tecnologias Permitidas
+
+- HTML
+- CSS
+- JavaScript
+
+### Restrições Obrigatórias
+
+- Não utilizar `innerHTML`.
+- Não utilizar Arrow Functions (`=>`).
+- Não utilizar comparações com `==` ou `!=`.
+- Utilizar apenas `===` e `!==`.
+- Não utilizar bibliotecas externas.
+- Não utilizar frameworks.
+- Não utilizar campos para digitação de valores.
+
+## Benefícios Esperados
+
+- Redução da dependência da memória.
+- Menor quantidade de interrupções.
+- Melhor organização do fluxo de atendimento.
+- Maior produtividade.
+- Redução do estresse durante o turno.
+- Melhor acompanhamento dos atendimentos realizados.
+- Facilidade de uso mesmo utilizando luvas.
