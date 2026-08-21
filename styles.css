@@ -32,6 +32,16 @@ button {
   padding: 24px;
 }
 
+.app-shell,
+.topbar,
+.panel,
+.mini-stats div,
+.turn-time-panel,
+.token-list li,
+.info-list li {
+  min-width: 0;
+}
+
 .topbar {
   display: flex;
   align-items: center;
@@ -115,7 +125,13 @@ h1 {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 12px;
   margin-bottom: 18px;
+}
+
+.panel-header h2 {
+  font-size: clamp(1.05rem, 1.7vw, 1.35rem);
+  overflow-wrap: anywhere;
 }
 
 .panel-tag {
@@ -186,6 +202,7 @@ h1 {
   padding: 12px 14px;
   min-height: 52px;
   font-weight: 600;
+  overflow-wrap: anywhere;
 }
 
 .token-list li::before {
@@ -203,6 +220,11 @@ h1 {
 .quick-actions,
 .call-card {
   margin-top: 18px;
+}
+
+.quick-actions {
+  display: grid;
+  gap: 12px;
 }
 
 .action-button {
@@ -259,6 +281,10 @@ h1 {
 }
 
 @media (max-width: 900px) {
+  .app-shell {
+    padding: 20px;
+  }
+
   .dashboard {
     grid-template-columns: 1fr 1fr;
   }
@@ -274,16 +300,86 @@ h1 {
   .queue-panel {
     grid-column: 1 / -1;
   }
+
+  .stats-panel,
+  .calls-panel {
+    grid-column: span 1;
+  }
 }
 
 @media (max-width: 640px) {
+  .app-shell {
+    padding: 12px;
+  }
+
   .topbar {
     flex-direction: column;
     gap: 16px;
     align-items: flex-start;
+    border-radius: 16px;
+    padding: 16px;
+    margin-bottom: 16px;
+  }
+
+  .turn-time-panel {
+    width: 100%;
   }
 
   .dashboard {
     grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .focus-panel,
+  .queue-panel,
+  .notifications-panel,
+  .stats-panel,
+  .calls-panel {
+    grid-column: 1 / -1;
+  }
+
+  .panel {
+    border-radius: 16px;
+    padding: 16px;
+  }
+
+  .panel-header {
+    align-items: flex-start;
+    flex-direction: column;
+    margin-bottom: 14px;
+  }
+
+  .current-token {
+    min-height: 120px;
+    border-radius: 14px;
+  }
+
+  .mini-stats {
+    gap: 10px;
+    margin-top: 14px;
+  }
+
+  .mini-stats div {
+    padding: 12px;
+  }
+
+  .token-list li,
+  .info-list li {
+    align-items: flex-start;
+    padding: 11px 12px;
+  }
+
+  .action-button {
+    min-height: 54px;
+  }
+}
+
+@media (max-width: 380px) {
+  .mini-stats {
+    grid-template-columns: 1fr;
+  }
+
+  h1 {
+    font-size: 1.45rem;
   }
 }
