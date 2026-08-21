@@ -111,14 +111,17 @@ h1 {
 
 .notifications-panel {
   grid-column: 1 / 2;
+  grid-row: 2;
 }
 
 .calls-panel {
   grid-column: 2 / 3;
+  grid-row: 2;
 }
 
 .stats-panel {
   grid-column: 3 / 4;
+  grid-row: 2;
 }
 
 .panel-header {
@@ -295,6 +298,7 @@ h1 {
   .stats-panel,
   .calls-panel {
     grid-column: auto;
+    grid-row: auto;
   }
 
   .queue-panel {
