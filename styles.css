@@ -220,6 +220,29 @@ h1 {
   justify-content: flex-start;
 }
 
+.show-more-button {
+  display: block;
+  width: fit-content;
+  margin: 14px auto 0;
+  padding: 9px 16px;
+  border: 1px solid var(--primary-color);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--primary-dark);
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.12s ease, color 0.12s ease, transform 0.12s ease;
+}
+
+.show-more-button:hover {
+  background: var(--primary-color);
+  color: #fff;
+}
+
+.show-more-button:active {
+  transform: scale(0.98);
+}
+
 .quick-actions,
 .call-card {
   margin-top: 18px;

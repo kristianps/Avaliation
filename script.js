@@ -16,6 +16,9 @@ var state = {
   callIndex: 0
 };
 
+var visibleQueueLimit = 5;
+var isQueueExpanded = false;
+
 function formatClock(date) {
   var hours = String(date.getHours()).padStart(2, "0");
   var minutes = String(date.getMinutes()).padStart(2, "0");
@@ -40,12 +43,27 @@ function renderCurrentToken() {
 
 function renderQueue() {
   var queueList = document.getElementById("queueList");
+  var toggleButton = document.getElementById("toggleQueueBtn");
+  var firstVisibleIndex = isQueueExpanded
+    ? 0
+    : Math.max(0, state.calledQueue.length - visibleQueueLimit);
   queueList.textContent = "";
 
-  for (var i = 0; i < state.calledQueue.length; i = i + 1) {
+  for (var i = firstVisibleIndex; i < state.calledQueue.length; i = i + 1) {
     var item = document.createElement("li");
     item.textContent = state.calledQueue[i];
     queueList.appendChild(item);
+  }
+
+  if (state.calledQueue.length > visibleQueueLimit) {
+    var hiddenCount = state.calledQueue.length - visibleQueueLimit;
+    toggleButton.hidden = false;
+    toggleButton.textContent = isQueueExpanded
+      ? "Mostrar menos"
+      : "Ver mais (" + hiddenCount + " anteriores)";
+    toggleButton.setAttribute("aria-expanded", String(isQueueExpanded));
+  } else {
+    toggleButton.hidden = true;
   }
 }
 
@@ -122,6 +140,12 @@ function nextCall() {
 
 var nextTokenButton = document.getElementById("nextTokenBtn");
 nextTokenButton.addEventListener("click", triggerNextToken);
+
+var toggleQueueButton = document.getElementById("toggleQueueBtn");
+toggleQueueButton.addEventListener("click", function () {
+  isQueueExpanded = !isQueueExpanded;
+  renderQueue();
+});
 
 var attendanceButton = document.getElementById("attendanceBtn");
 attendanceButton.addEventListener("click", registerAttendance);
