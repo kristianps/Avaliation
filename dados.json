@@ -1,0 +1,82 @@
+{
+  "categorias": [
+    "Iluminação",
+    "Limpeza urbana",
+    "Vias públicas",
+    "Outro"
+  ],
+  "abas": [
+    {
+      "id": "login",
+      "nome": "Login",
+      "titulo": "Acesso ao VozCidadã",
+      "descricao": "Informe seus dados para entrar no sistema e continuar seus serviços municipais.",
+      "formClass": "form-acesso",
+      "campos": [
+        { "tipo": "text", "id": "cpf-login", "nome": "cpf-login", "label": "CPF", "placeholder": "000.000.000-00", "required": true },
+        { "tipo": "password", "id": "senha-login", "nome": "senha-login", "label": "Senha", "placeholder": "Digite sua senha", "required": true }
+      ],
+      "checkbox": { "id": "manter-conectado", "label": "Manter sessão iniciada" },
+      "botao": "Entrar",
+      "links": [
+        { "texto": "Esqueci minha senha", "acao": "recuperar-modal" },
+        { "texto": "Criar conta", "acao": "cadastro" }
+      ]
+    },
+    {
+      "id": "cadastro",
+      "nome": "Cadastro",
+      "titulo": "Crie sua conta",
+      "descricao": "Cadastre-se para acessar solicitações, notificações e serviços digitais da cidade.",
+      "formClass": "form-cadastro",
+      "campos": [
+        { "tipo": "text", "id": "nome-cadastro", "nome": "nome-cadastro", "label": "Nome completo", "placeholder": "Seu nome", "required": true },
+        { "tipo": "email", "id": "email-cadastro", "nome": "email-cadastro", "label": "E-mail", "placeholder": "seu@email.com", "required": true },
+        { "tipo": "text", "id": "cpf-cadastro", "nome": "cpf-cadastro", "label": "CPF", "placeholder": "000.000.000-00", "required": true },
+        { "tipo": "password", "id": "senha-cadastro", "nome": "senha-cadastro", "label": "Senha", "placeholder": "Crie uma senha", "required": true },
+        { "tipo": "password", "id": "senha-confirmar", "nome": "senha-confirmar", "label": "Confirmar senha", "placeholder": "Repita a senha", "required": true }
+      ],
+      "botao": "Cadastrar",
+      "links": [{ "texto": "Já tenho acesso", "acao": "login" }]
+    }
+  ],
+  "solicitacoes": [
+    {
+      "titulo": "Buraco na rua da escola",
+      "categoria": "Vias públicas",
+      "bairro": "Centro",
+      "descricao": "Há um buraco grande próximo à entrada da escola municipal, o que dificulta a passagem de pedestres e veículos.",
+      "status": "Em análise"
+    },
+    {
+      "titulo": "Lâmpada apagada",
+      "categoria": "Iluminação",
+      "bairro": "Vila Nova",
+      "descricao": "A iluminação pública do trecho da praça está apagada desde a noite de quinta-feira.",
+      "status": "Em andamento"
+    },
+    {
+      "titulo": "Entulho em calçada",
+      "categoria": "Limpeza urbana",
+      "bairro": "Jardim América",
+      "descricao": "Material de construção foi abandonado na calçada e está bloqueando o passeio.",
+      "status": "Resolvido"
+    }
+  ],
+  "currentToken": "A-010",
+  "calledQueue": ["A-005", "A-006", "A-007", "A-008", "A-009"],
+  "attendanceCount": 18,
+  "nextNumber": 11,
+  "visibleQueueLimit": 5,
+  "notifications": [
+    "Coordenadora: material de curativo em estoque.",
+    "Enfermeira: paciente do setor 2 em observação.",
+    "Recepção: atendimento prioritário agendado."
+  ],
+  "calls": [
+    { "name": "Maria Souza", "setor": "Recepção", "horario": "08:42" },
+    { "name": "Dr. Almeida", "setor": "Clínica", "horario": "08:47" },
+    { "name": "Setor de Vacinas", "setor": "Administração", "horario": "08:53" }
+  ],
+  "callIndex": 0
+}
